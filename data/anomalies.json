@@ -1,0 +1,51 @@
+[
+  {
+    "unit_id": "u0099",
+    "body_idx": 109,
+    "part": "part1_intros",
+    "text": "Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0106",
+    "body_idx": 117,
+    "part": "part1_intros",
+    "text": "Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0197",
+    "body_idx": 219,
+    "part": "part1_intros",
+    "text": "Vấn đề 5.5. Hệ thống tòa án và thủ tục xét xử của Anh",
+    "anomaly": "Duplicate heading in source document: 'Vấn đề 5.5. Hệ thống tòa án và thủ tục xét xử của Anh' repeats an earlier subtopic (u0183) in the same section; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0372",
+    "body_idx": 413,
+    "part": "part2_conclusions",
+    "text": "Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0379",
+    "body_idx": 420,
+    "part": "part2_conclusions",
+    "text": "Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0736",
+    "body_idx": 788,
+    "part": "part3_theory",
+    "text": "Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.3. Pháp luật một số nước thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  },
+  {
+    "unit_id": "u0749",
+    "body_idx": 801,
+    "part": "part3_theory",
+    "text": "Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law",
+    "anomaly": "In the source document, 'Vấn đề 3.4. Nguồn của các hệ thống pháp luật thuộc dòng họ Civil Law' appears under Topic 3 (Common Law) but its heading and body text discuss Civil Law; translated faithfully as written."
+  }
+]
