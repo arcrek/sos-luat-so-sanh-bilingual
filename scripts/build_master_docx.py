@@ -103,7 +103,8 @@ def add_formatted_runs(p, text: str, base_bold: bool = False, font_size: float =
         if not part:
             continue
         if part.startswith("[Note:") and part.endswith("]"):
-            r = p.add_run(part)
+            # Entire [Note: ...] block is styled italic; strip any stray markdown asterisks inside it
+            r = p.add_run(part.replace("*", ""))
             r.italic = True
             r.font.name = "Calibri"
             r.font.size = Pt(font_size - 0.5)
